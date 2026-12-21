@@ -1,0 +1,23 @@
+{
+  "emi.category.colonyemi.architects_cutter": "Architect's Cutter",
+  "emi.category.colonyemi.builder_resources": "Recursos do construtor",
+  "colonyemi.export.tooltip": "Abrir na árvore de receitas do EMI tudo o que o construtor ainda precisa",
+  "colonyemi.export.empty": "O construtor não precisa de nada",
+  "emi.category.colonyemi.colony_requests": "Pedidos da colônia",
+  "colonyemi.export.requests.tooltip": "Abrir todos os itens pedidos na árvore de receitas do EMI",
+  "colonyemi.export.requests.empty": "Nenhum pedido aberto",
+  "colonyemi.needs.title": "Necessidades da colônia",
+  "colonyemi.needs.empty": "Os construtores não precisam de blocos do Domum Ornamentum",
+  "colonyemi.needs.missing": "Faltando: %s",
+  "colonyemi.needs.click": "Clique para preencher o cortador, Shift para uma pilha",
+  "colonyemi.cutter.tree": "Abrir aqui a última lista do construtor ou da prancheta na árvore de receitas do EMI. Pressione R em um bloco do Domum Ornamentum e depois + para preencher o cortador",
+  "colonyemi.cutter.missing": "Faltam blocos no seu inventário",
+  "colonyemi.requests.tooltip": "Pedidos abertos: escolha um para ver suas receitas",
+  "colonyemi.do_needs.tooltip": "Necessário aos construtores: ainda sem receita",
+  "colonyemi.do_needs.title": "Necessário aos construtores",
+  "colonyemi.do_needs.select": "Escolher",
+  "colonyemi.do_needs.from_clipboard": "Da lista da prancheta",
+  "colonyemi.needs.none": "Nenhum pedido",
+  "colonyemi.config.teachWithoutItems": "Ensinar receitas sem itens",
+  "colonyemi.config.teachWithoutItems.tooltip": "\"+\" no EMI preenche a grade de ensino de um artesão mesmo sem os itens no inventário. Sempre ativo no criativo."
+}

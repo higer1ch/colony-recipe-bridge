@@ -1,0 +1,23 @@
+{
+  "emi.category.colonyemi.architects_cutter": "Architect's Cutter",
+  "emi.category.colonyemi.builder_resources": "建築家の資材",
+  "colonyemi.export.tooltip": "建築家がまだ必要とするものをすべてEMIのレシピツリーで開く",
+  "colonyemi.export.empty": "建築家に必要なものはありません",
+  "emi.category.colonyemi.colony_requests": "コロニーのリクエスト",
+  "colonyemi.export.requests.tooltip": "リクエストされたアイテムをすべてEMIのレシピツリーで開く",
+  "colonyemi.export.requests.empty": "未完了のリクエストはありません",
+  "colonyemi.needs.title": "コロニーの必要物",
+  "colonyemi.needs.empty": "建築家はDomum Ornamentumのブロックを必要としていません",
+  "colonyemi.needs.missing": "不足：%s",
+  "colonyemi.needs.click": "クリックでカッターに詰める、Shiftで1スタック",
+  "colonyemi.cutter.tree": "最後に開いた建築家またはクリップボードのリストを、ここでEMIのレシピツリーとして開きます。Domum OrnamentumのブロックでRを押し、+でカッターに詰めます",
+  "colonyemi.cutter.missing": "インベントリにブロックが足りません",
+  "colonyemi.requests.tooltip": "未完了のリクエスト：選ぶとそのレシピを表示",
+  "colonyemi.do_needs.tooltip": "建築家が必要：レシピ未登録",
+  "colonyemi.do_needs.title": "建築家が必要",
+  "colonyemi.do_needs.select": "選択",
+  "colonyemi.do_needs.from_clipboard": "クリップボードのリストから",
+  "colonyemi.needs.none": "リクエストなし",
+  "colonyemi.config.teachWithoutItems": "アイテムなしでレシピを教える",
+  "colonyemi.config.teachWithoutItems.tooltip": "インベントリにアイテムがなくても、EMIの「+」で職人の教育グリッドを埋めます。クリエイティブでは常にオン。"
+}

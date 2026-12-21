@@ -1,0 +1,23 @@
+{
+  "emi.category.colonyemi.architects_cutter": "Architect's Cutter",
+  "emi.category.colonyemi.builder_resources": "Ressourcen des Bauarbeiters",
+  "colonyemi.export.tooltip": "Alles, was der Bauarbeiter noch braucht, im EMI-Rezeptbaum öffnen",
+  "colonyemi.export.empty": "Der Bauarbeiter braucht nichts",
+  "emi.category.colonyemi.colony_requests": "Anfragen der Kolonie",
+  "colonyemi.export.requests.tooltip": "Alle angefragten Gegenstände im EMI-Rezeptbaum öffnen",
+  "colonyemi.export.requests.empty": "Keine offenen Anfragen",
+  "colonyemi.needs.title": "Bedarf der Kolonie",
+  "colonyemi.needs.empty": "Die Bauarbeiter brauchen keine Domum-Ornamentum-Blöcke",
+  "colonyemi.needs.missing": "Fehlt: %s",
+  "colonyemi.needs.click": "Klicken, um den Cutter zu füllen, Shift für einen Stapel",
+  "colonyemi.cutter.tree": "Die letzte Liste des Bauarbeiters oder des Klemmbretts hier im EMI-Rezeptbaum öffnen. R auf einem Domum-Ornamentum-Block drücken, dann +, um den Cutter zu füllen",
+  "colonyemi.cutter.missing": "Blöcke fehlen im Inventar",
+  "colonyemi.requests.tooltip": "Offene Anfragen: eine wählen, um ihre Rezepte zu sehen",
+  "colonyemi.do_needs.tooltip": "Von Bauarbeitern gebraucht: noch kein Rezept",
+  "colonyemi.do_needs.title": "Von Bauarbeitern gebraucht",
+  "colonyemi.do_needs.select": "Wählen",
+  "colonyemi.do_needs.from_clipboard": "Aus der Klemmbrett-Liste",
+  "colonyemi.needs.none": "Keine Anfragen",
+  "colonyemi.config.teachWithoutItems": "Rezepte ohne Gegenstände beibringen",
+  "colonyemi.config.teachWithoutItems.tooltip": "„+“ in EMI füllt das Lernraster eines Handwerkers, auch wenn die Gegenstände nicht im Inventar sind. Im Kreativmodus immer an."
+}
