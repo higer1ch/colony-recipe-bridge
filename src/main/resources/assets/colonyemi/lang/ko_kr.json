@@ -1,0 +1,23 @@
+{
+  "emi.category.colonyemi.architects_cutter": "Architect's Cutter",
+  "emi.category.colonyemi.builder_resources": "건축가 자재",
+  "colonyemi.export.tooltip": "건축가에게 아직 필요한 모든 것을 EMI 레시피 트리에서 열기",
+  "colonyemi.export.empty": "건축가에게 필요한 것이 없습니다",
+  "emi.category.colonyemi.colony_requests": "식민지 요청",
+  "colonyemi.export.requests.tooltip": "요청된 모든 아이템을 EMI 레시피 트리에서 열기",
+  "colonyemi.export.requests.empty": "열린 요청이 없습니다",
+  "colonyemi.needs.title": "식민지에 필요한 것",
+  "colonyemi.needs.empty": "건축가에게 Domum Ornamentum 블록이 필요하지 않습니다",
+  "colonyemi.needs.missing": "부족: %s",
+  "colonyemi.needs.click": "클릭하면 절단기를 채움, Shift는 한 묶음",
+  "colonyemi.cutter.tree": "마지막 건축가 또는 클립보드 목록을 여기서 EMI 레시피 트리로 엽니다. Domum Ornamentum 블록에서 R을 누른 뒤 +로 절단기를 채우세요",
+  "colonyemi.cutter.missing": "인벤토리에 블록이 부족합니다",
+  "colonyemi.requests.tooltip": "열린 요청: 하나를 골라 레시피 보기",
+  "colonyemi.do_needs.tooltip": "건축가에게 필요: 아직 레시피 없음",
+  "colonyemi.do_needs.title": "건축가에게 필요",
+  "colonyemi.do_needs.select": "선택",
+  "colonyemi.do_needs.from_clipboard": "클립보드 목록에서",
+  "colonyemi.needs.none": "요청 없음",
+  "colonyemi.config.teachWithoutItems": "아이템 없이 레시피 가르치기",
+  "colonyemi.config.teachWithoutItems.tooltip": "인벤토리에 아이템이 없어도 EMI의 \"+\"가 장인의 학습 격자를 채웁니다. 크리에이티브에서는 항상 켜짐."
+}

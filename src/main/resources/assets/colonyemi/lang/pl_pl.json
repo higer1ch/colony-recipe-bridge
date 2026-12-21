@@ -1,0 +1,23 @@
+{
+  "emi.category.colonyemi.architects_cutter": "Architect's Cutter",
+  "emi.category.colonyemi.builder_resources": "Zasoby budowniczego",
+  "colonyemi.export.tooltip": "Otwórz w drzewie receptur EMI wszystko, czego budowniczy jeszcze potrzebuje",
+  "colonyemi.export.empty": "Budowniczy niczego nie potrzebuje",
+  "emi.category.colonyemi.colony_requests": "Zamówienia kolonii",
+  "colonyemi.export.requests.tooltip": "Otwórz wszystkie zamówione przedmioty w drzewie receptur EMI",
+  "colonyemi.export.requests.empty": "Brak otwartych zamówień",
+  "colonyemi.needs.title": "Potrzeby kolonii",
+  "colonyemi.needs.empty": "Budowniczy nie potrzebują bloków Domum Ornamentum",
+  "colonyemi.needs.missing": "Brakuje: %s",
+  "colonyemi.needs.click": "Kliknij, aby wypełnić przecinarkę, Shift — cały stos",
+  "colonyemi.cutter.tree": "Otwórz tutaj ostatnią listę budowniczego lub schowka w drzewie receptur EMI. Naciśnij R na bloku Domum Ornamentum, potem +, aby wypełnić przecinarkę",
+  "colonyemi.cutter.missing": "Brakuje bloków w ekwipunku",
+  "colonyemi.requests.tooltip": "Otwarte zamówienia: wybierz jedno, aby zobaczyć jego receptury",
+  "colonyemi.do_needs.tooltip": "Potrzebne budowniczym: jeszcze bez receptury",
+  "colonyemi.do_needs.title": "Potrzebne budowniczym",
+  "colonyemi.do_needs.select": "Wybierz",
+  "colonyemi.do_needs.from_clipboard": "Z listy schowka",
+  "colonyemi.needs.none": "Brak zamówień",
+  "colonyemi.config.teachWithoutItems": "Ucz receptur bez przedmiotów",
+  "colonyemi.config.teachWithoutItems.tooltip": "„+” w EMI wypełnia siatkę nauki rzemieślnika, nawet gdy przedmiotów nie ma w ekwipunku. W trybie kreatywnym zawsze włączone."
+}

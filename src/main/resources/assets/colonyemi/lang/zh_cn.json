@@ -1,0 +1,23 @@
+{
+  "emi.category.colonyemi.architects_cutter": "Architect's Cutter",
+  "emi.category.colonyemi.builder_resources": "建筑工资源",
+  "colonyemi.export.tooltip": "在 EMI 配方树中打开建筑工仍需要的所有东西",
+  "colonyemi.export.empty": "建筑工什么都不需要",
+  "emi.category.colonyemi.colony_requests": "殖民地请求",
+  "colonyemi.export.requests.tooltip": "在 EMI 配方树中打开所有被请求的物品",
+  "colonyemi.export.requests.empty": "没有未完成的请求",
+  "colonyemi.needs.title": "殖民地需求",
+  "colonyemi.needs.empty": "建筑工不需要任何 Domum Ornamentum 方块",
+  "colonyemi.needs.missing": "缺少：%s",
+  "colonyemi.needs.click": "点击填充切割机，Shift 填充一组",
+  "colonyemi.cutter.tree": "在此处用 EMI 配方树打开最近的建筑工或剪贴板清单。在 Domum Ornamentum 方块上按 R，再按 + 填充切割机",
+  "colonyemi.cutter.missing": "背包中缺少方块",
+  "colonyemi.requests.tooltip": "未完成的请求：选择一个查看其配方",
+  "colonyemi.do_needs.tooltip": "建筑工需要：尚无配方",
+  "colonyemi.do_needs.title": "建筑工需要",
+  "colonyemi.do_needs.select": "选择",
+  "colonyemi.do_needs.from_clipboard": "来自剪贴板清单",
+  "colonyemi.needs.none": "没有请求",
+  "colonyemi.config.teachWithoutItems": "无需物品即可教授配方",
+  "colonyemi.config.teachWithoutItems.tooltip": "即使背包中没有这些物品，EMI 中的“+”也会填充工匠的教学网格。创造模式下始终开启。"
+}

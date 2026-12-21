@@ -1,0 +1,23 @@
+{
+  "emi.category.colonyemi.architects_cutter": "Architect's Cutter",
+  "emi.category.colonyemi.builder_resources": "Ресурси будівельника",
+  "colonyemi.export.tooltip": "Відкрити все, що ще потрібно будівельнику, у дереві рецептів EMI",
+  "colonyemi.export.empty": "Будівельнику нічого не потрібно",
+  "emi.category.colonyemi.colony_requests": "Запити колонії",
+  "colonyemi.export.requests.tooltip": "Відкрити всі запитані предмети в дереві рецептів EMI",
+  "colonyemi.export.requests.empty": "Немає відкритих запитів",
+  "colonyemi.needs.title": "Потреби колонії",
+  "colonyemi.needs.empty": "Будівельникам не потрібні блоки Domum Ornamentum",
+  "colonyemi.needs.missing": "Бракує: %s",
+  "colonyemi.needs.click": "Клік — заповнити різак, Shift — цілий стак",
+  "colonyemi.cutter.tree": "Відкрити тут останній список будівельника або записника в дереві рецептів EMI. Натисніть R на блоці Domum Ornamentum, потім +, щоб заповнити різак",
+  "colonyemi.cutter.missing": "В інвентарі бракує блоків",
+  "colonyemi.requests.tooltip": "Відкриті запити: виберіть один, щоб побачити його рецепти",
+  "colonyemi.do_needs.tooltip": "Потрібно будівельникам: рецепта ще немає",
+  "colonyemi.do_needs.title": "Потрібно будівельникам",
+  "colonyemi.do_needs.select": "Вибрати",
+  "colonyemi.do_needs.from_clipboard": "Зі списку записника",
+  "colonyemi.needs.none": "Немає запитів",
+  "colonyemi.config.teachWithoutItems": "Навчати рецептів без предметів",
+  "colonyemi.config.teachWithoutItems.tooltip": "«+» в EMI заповнює сітку навчання ремісника, навіть якщо предметів немає в інвентарі. У творчому режимі працює завжди."
+}

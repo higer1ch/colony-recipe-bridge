@@ -45,7 +45,7 @@ The mod works with whichever is installed (EMI if you have both). Everything not
 ## Installation
 
 1. Install Forge 47.4 or newer for Minecraft 1.20.1.
-2. Install **MineColonies** (tested with 1.20.1-1.1.1323) and **EMI** (tested with 1.1.24+1.20.1) **or JEI** (built against the JEI 15.2 API, tested with 15.75; recent JEI versions also need **MezzConfig**). MineColonies also needs **BlockUI** and **Domum Ornamentum**, which this mod uses too (tested with BlockUI 1.20.1-1.0.194 and Domum Ornamentum 1.20.1-1.0.304); they are usually installed together with MineColonies.
+2. Install **MineColonies** (tested with 1.20.1-1.1.1323 and 1.20.1-1.1.1335) and **EMI** (tested with 1.1.24+1.20.1) **or JEI** (built against the JEI 15.2 API, tested with 15.75; recent JEI versions also need **MezzConfig**). MineColonies also needs **BlockUI** and **Domum Ornamentum**, which this mod uses too (tested with BlockUI 1.20.1-1.0.194 and Domum Ornamentum 1.20.1-1.0.304); they are usually installed together with MineColonies.
 3. Put the Colony Recipe Bridge jar (`colonyemi-…+1.20.1.jar`, the file name stays the same as before the rename) into the `mods` folder. **Client only**, not needed on the server.
 
 Replaces "Minecolonies EMI Integration"; don't use both at once.
@@ -60,6 +60,10 @@ Replaces "Minecolonies EMI Integration"; don't use both at once.
 - Clicks in the EMI recipe tree are read through EMI's internal tree screen; if that changes, the tree simply behaves as in plain EMI.
 - With JEI, MineColonies' own "open requests" button in the teaching windows is hidden and replaced with the mod's (same place, same list window, filtered).
 - Teaching windows: what a crafter can learn is worked out the same way as MineColonies' own JEI integration does it; **+** sends MineColonies' own "transfer recipe to teaching grid" message, so the server needs nothing but MineColonies. This relies on more MineColonies internals than the rest of the mod: its teaching windows and "open requests" window, its recipe analyzer, the teaching message, and (through reflection) a few private fields of the stonemason's window. An update may break these features; a failing button or **+** writes an error to the log instead of crashing the game.
+
+## Languages
+
+English, Russian, Ukrainian, German, French, Spanish, Brazilian Portuguese, Polish, Simplified Chinese, Japanese and Korean. The translations other than English and Russian were made with AI (see below) — if something reads wrong in your language, please open an issue or a pull request.
 
 ## Building from source
 
